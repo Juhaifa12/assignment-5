@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap');
+.hind-madurai-light {
+  font-family: "Hind Madurai", sans-serif;
+  font-style: normal;
+}
+.body{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+/* navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+.left-logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.left-logo img{
+    width: 50px;
+    height: 50px;
+}
+.left-logo h1{
+    color: #006747;
+    font-weight: bold;
+}
+.right-logo{
+    display: flex;
+    gap: 20px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+.heart ,.coin{
+    background-color: rgba(65, 255, 107, 0.1);
+    border-radius: 50px;
+}
+.heart{
+    height: 52px;
+    width: 123px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.coin{
+    width: 106px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.heart img{
+width: 30px;
+height: 30px;
+}
+.coin img{
+    width: 24px;
+    height: 24px;
+}
+#heart-count, #coin-count{
+    font-weight: bold;
+    font-size: 1rem;
+}
+button{
+    background-color: #00A63E;
+    width: 127px;
+    height: 52px;
+    border-radius: 50px;
+    color: #FFFFFF;
+    font-weight: 600;
+    border: none;
+}
+/* banner */
+.banner{
+    background: linear-gradient(to right, rgba(1, 50, 35, 1) 0%,rgba(0, 103, 71, 1) 50%,rgba(1, 50, 35, 1) 100%);
+    padding: 12px 60px;
+    text-align: center;
+}
+.banner img{
+    width: 92px;
+    height: 92px;
+    margin-bottom: 11px;
+}
+.banner h1{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 0;
+    margin-bottom: 11px;
+}
+.banner p{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0;
+}
+/* main section */
